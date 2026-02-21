@@ -1,0 +1,486 @@
+/* * {
+  margin: 0;
+  padding: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+/* Bestselling Products */
+/* .widget {
+  width: 1263px;
+  height: 489px;
+  padding: 15px 0;
+  background: linear-gradient(rgba(128, 128, 128, 0.171), white);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 40px auto;
+}
+
+.title-wrap {
+  display: flex;
+  justify-content: center;
+  justify-content: space-between;
+  padding: 6px;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.title-wrap button {
+  width: 155px;
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  border-radius: 30px;
+  background: none;
+}
+
+.title-wrap button:hover {
+  background: rgba(162, 162, 162, 0.396);
+}
+
+.react-multi {
+  width: 1260px;
+  height: 426px;
+  display: flex;
+}
+ul li {
+  list-style-type: none;
+}
+
+.img1 {
+  width: 200px;
+  height: 410px;
+  margin-left: 20px;
+  border-radius: 10px;
+  padding: 5px;
+  background: white;
+  box-shadow: 0px 0px 1px;
+  margin-top: 5px;
+}
+.pc-image {
+  width: 184px;
+  height: 276px;
+  border-radius: 10px;
+}
+.pc-lay {
+  position: relative;
+}
+
+.pc-btn {
+  position: absolute;
+  top: 5px;
+  left: 150px;
+  z-index: 5;
+}
+.pc-btn button {
+  background: white;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.pc-btn button:hover {
+  color: rgba(254, 209, 103, 0.59);
+}
+
+.title-info {
+  font-size: 14px;
+}
+.social {
+  margin-top: 5px;
+}
+.heart-icon {
+  width: 12px;
+  height: 12px;
+}
+
+.social p span {
+  color: rgb(255, 180, 40);
+}
+.rating {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+}
+.rating p {
+  font-size: 11px;
+}
+.stars i {
+  font-size: 11px;
+  position: relative;
+  bottom: 3px;
+  color: rgb(255, 180, 40);
+}
+.camera {
+  width: 18px;
+  height: 18px;
+  position: relative;
+  bottom: 3px;
+}
+
+.badge-item {
+  display: flex;
+  gap: 8px;
+  color: orange;
+  font-size: 12px;
+}
+.price {
+  font-weight: 800;
+  color: orange;
+}
+
+.heart {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  font-size: 18px;
+  position: relative;
+  bottom: 20px;
+  left: 15px;
+  cursor: pointer;
+}
+
+.heart button:hover {
+  color: rgba(254, 209, 103, 0.59);
+}
+.prev-btn:hover {
+  background: orange;
+  color: white;
+}
+.prev-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: none;
+  position: absolute;
+  bottom: 64%;
+  left: 300px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  z-index: 100;
+  font-size: 20px;
+}
+.next-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 64%;
+  right: 295px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.next-btn:hover {
+  background: orange;
+  color: white;
+}
+
+.img2 {
+  width: 186px;
+  height: 420px;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.see-all-background {
+  position: relative;
+  bottom: 5px;
+  height: 430px;
+  border-radius: 10px;
+}
+
+.img2 p {
+  width: 100px;
+  margin-left: 40px;
+  position: absolute;
+  bottom: 50%;
+  text-align: center;
+  z-index: 100;
+  color: white;
+  font-size: 19px;
+}
+
+.next-btns {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  margin-left: 75px;
+  position: absolute;
+  bottom: 40%;
+  text-align: center;
+  z-index: 100;
+  border: solid 0.1px white;
+  color: white;
+  background: none;
+  align-items: center;
+}
+
+.badge-items {
+  display: flex;
+  gap: 8px;
+  color: gray;
+  font-size: 12px;
+} */
+
+/* Advantageous Products */
+
+/* .prev-btn2:hover {
+  background: orange;
+  color: white;
+}
+.prev-btn2 {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: none;
+  position: absolute;
+  top: 92%;
+  left: 300px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  z-index: 100;
+  font-size: 20px;
+}
+.next-btn2 {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: absolute;
+  top: 92%;
+  transform: translatex(-50%);
+  right: 280px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.next-btn2:hover {
+  background: orange;
+  color: white;
+} */
+
+/* Brands Just for You */
+/* 
+.brands {
+  width: 1250px;
+  padding: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 40px auto;
+}
+.track {
+  display: flex;
+  gap: 20px;
+}
+
+.banner-image {
+  width: 111px;
+  height: 111px;
+  margin-top: 20px;
+}
+
+.prev-btn3:hover {
+  background: orange;
+  color: white;
+}
+.prev-btn3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: none;
+  position: absolute;
+  top: 135%;
+  left: 300px;
+  background: #ffffffb4;
+  box-shadow: 5px 5px 35px rgb(97, 96, 96);
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+.next-btn3 {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  position: absolute;
+  top: 135%;
+  right: 290px;
+  background: #ffffffb4;
+  box-shadow: 5px 5px 35px rgb(97, 96, 96);
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.next-btn3:hover {
+  background: orange;
+  color: white;
+}
+
+/* Advantageous Products */
+/* 
+.rating2 {
+  display: flex;
+  margin-top: 20px;
+  font-size: 14px;
+}
+.rating1 {
+  font-size: 18px;
+  margin-top: 35px;
+}
+.prev-btn4:hover {
+  background: orange;
+  color: white;
+}
+.prev-btn4 {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: none;
+  position: absolute;
+  top: 200%;
+  left: 300px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 5px;
+  cursor: pointer;
+  z-index: 100;
+  font-size: 20px;
+}
+.next-btn4 {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  position: absolute;
+  top: 200%;
+  transform: translatex(-50%);
+  right: 280px;
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.next-btn4:hover {
+  background: orange;
+  color: white;
+} */
+
+/* Categories Just for You  */
+
+/* .for-you {
+  width: 1250px;
+  padding: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 40px auto;
+}
+.track2 {
+  display: flex;
+  gap: 20px;
+  margin-top: 10px;
+}
+.banner-image1 {
+  width: 185px;
+  height: 150px;
+} */
+
+.bic-seo {
+  padding: 0 20px;
+  width: 1200px;
+  height: 240px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto;
+}
+
+.bountique-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.btn:hover,
+.btn1:hover,
+.btn2:hover {
+  border: solid 0.1px orange;
+  background: white;
+  color: orange;
+}
+.btn {
+  width: 112px;
+  height: 30px;
+  border-radius: 40px;
+  border: solid 0.1px rgba(59, 59, 59, 0.377);
+  background: white;
+}
+
+.btn1 {
+  width: 130px;
+  height: 30px;
+  border-radius: 40px;
+  border: solid 0.1px rgba(59, 59, 59, 0.377);
+  background: white;
+}
+
+.btn2 {
+  width: 170px;
+  height: 30px;
+  border-radius: 40px;
+  border: solid 0.1px rgba(59, 59, 59, 0.377);
+  background: white;
+}
+
+/* Trendyol is the only thing you need for all your needs! */
+
+.sen-info {
+  border-top: 1px solid #e5e5e5; /* ზემოთ თხელი ხაზი */
+  margin-top: 40px;
+  padding-top: 30px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.text-info h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.info-body span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.info-body p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #666;
+}
